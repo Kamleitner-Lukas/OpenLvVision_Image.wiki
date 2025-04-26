@@ -10,7 +10,7 @@ System Requirements:
 
 ***
 
-### Third party copyrights:
+# Third party copyrights:
 © 2000–2025 National Instruments Corporation. All rights reserved.
 
 Third party copyrights are property of their respective owners.
