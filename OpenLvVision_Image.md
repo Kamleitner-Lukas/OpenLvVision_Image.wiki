@@ -1,4 +1,4 @@
-# OpenLvVision:
+# OpenLvVision_Image:
 
 OpenLvVision is an open-source library designed for image processing within the LabView environment. 
 It provides fundamental image handling capabilities, including management, file input/output, data access, and various image manipulation functions.
@@ -6,7 +6,7 @@ It provides fundamental image handling capabilities, including management, file 
 System Requirements:
    *  LabView 2024 or newer (including the Community Edition)
    *  Windows operating system
-   *  NI Vision Development Module (license not required)
+   *  [Vision Development Module](https://www.ni.com/de/support/downloads/software-products/download.vision-development-module.html) (license not required) 
 
 ***
 
