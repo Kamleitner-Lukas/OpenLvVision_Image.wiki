@@ -1250,6 +1250,8 @@
 <B>source</B> <P><B>source</B> describes the origin of the error or warning.</P>
 <P></P>
 <P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error.</P>
+
+
 </TD>
 </TR>
 </Table>
@@ -1707,7 +1709,7 @@
 <HR>
 <A NAME="WriteImageFileTIFF.vi"></A><H2>WriteImageFileTIFF.vi</H2>
 <P>Saves the image to a file in the chosen format.</P>
-<P><IMG SRC="https://github.com/user-attachments/assets/287ffe17-6446-46f1-b570-2a327dde0a11" ALT="WriteImageFileTIFF.vi"></P>
+<P><IMG SRC="https://github.com/user-attachments/assets/e1b538df-0c7f-41e4-a5ba-3c8c910ab36d" ALT="WriteImageFileTIFF.vi"></P>
 <Table>
 <TR valign=TOP>
 <TD>
