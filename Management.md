@@ -1306,7 +1306,7 @@
 </TR>
 </Table>
 <HR>
-<A NAME="IMAQImageTypeToOVL.vi"></A><H2>IMAQImageTypeToOVL.vi</H2>
+<A NAME="IMAQImageTypeToOVL.vi"></A><H2>IMAQImageTypeToOLV.vi</H2>
 <P>Convert the OLV image format to the IMAQ image format</P>
 <P><IMG SRC="https://github.com/user-attachments/assets/9f094ea2-61a9-4ef7-a707-6967b633669d" ALT="IMAQImageTypeToOVL.vi"></P>
 <Table>
