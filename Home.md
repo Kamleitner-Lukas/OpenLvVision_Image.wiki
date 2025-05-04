@@ -1,7 +1,7 @@
 # OpenLvVision_Image:
 
 OpenLvVision is an open-source library designed for image processing within the LabView environment. 
-It provides fundamental image handling capabilities, including management, file input/output, data access, and various image manipulation functions.
+It provides fundamental image handling capabilities, including management, file input/output, data access.
 
 Functions:
 * [Management](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/Management)
@@ -25,6 +25,19 @@ Functions:
   * [ReadImgeFileInfo](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/File#readimagefileinfovi)
   * [ReadImageFileWithVisionInfo](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/File#readimagefilewithvisioninfovi)
   * [GetFileString](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/File#getfilestringvi)
+* [DataAccess](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/Data-Access)
+  * [ImageToArray](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/Data-Access#imagetoarrayvi)
+  * [ArrayToImage](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/Data-Access#arraytoimagevi)
+  * [RgbaToNumber](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/Data-Access#rgbatonumbervi)
+  * [NumberToRgba](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/Data-Access#numbertorgbavi)
+  * [ImageToDvr](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/Data-Access#imagetodvrvi)
+  * [ReadPixel](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/Data-Access#readpixelvi)
+  * [WritePixel](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/Data-Access#writepixelvi)
+  * [ReadColumn](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/Data-Access#readcolumnvi)
+  * [WriteColumn](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/Data-Access#writecolumnvi)
+  * [ReadRow](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/Data-Access#readrowvi)
+  * [WriteRow](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/Data-Access#writerowvi)
+
 
 System Requirements:
    *  LabView 2024 or newer (including the Community Edition)
