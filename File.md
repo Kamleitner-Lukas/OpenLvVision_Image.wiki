@@ -1927,5 +1927,1039 @@
 </TD>
 </TR>
 </Table>
+<HR>
+<A NAME="GetFileString.vi"></A><H2>GetFileString.vi</H2>
+<P>Returns the entire image content encoded as a string representing an image file, suitable for saving or transferring over the network.</P>
+<P><IMG SRC="https://github.com/user-attachments/assets/e020b0b0-d4da-4903-acae-42fdb8fc7206" ALT="GetFileString.vi"></P>
+<HR>
+<A NAME="GetFileStringBmp.vi"></A><H2>GetFileStringBmp.vi</H2>
+<P>Returns the entire image content encoded as a string representing an image file, suitable for saving or transferring over the network.</P>
+<P><IMG SRC="https://github.com/user-attachments/assets/3e307cba-4b3d-4897-8b9f-7dab77d58713" ALT="GetFileStringBmp.vi"></P>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/93bd5727-fe92-40ad-800d-87a4d2a5f87e" ALT="cerrcodeclst"></P>
+</TD>
+<TD>
+<B>error in</B> <P><B>error in</B> can accept error information wired from VIs previously called. Use this information to decide if any functionality should be bypassed in the event of errors from other VIs.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error. </P>
+</TD>
+</TR>
+</Table>
+<UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/79211875-2bf8-4774-9601-e38cd492f53d" ALT="cbool"></P>
+</TD>
+<TD>
+<B>status</B> <P><B>status</B> is TRUE (X) if an error occurred or FALSE (checkmark) to indicate a warning or that no error occurred.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/362e56e4-8a44-41b1-8042-ceac2d93a68f" ALT="ci32"></P>
+</TD>
+<TD>
+<B>code</B> </TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/4e8d19c1-630b-4d53-99c8-ae2eebaca880" ALT="cstr"></P>
+</TD>
+<TD>
+<B>source</B> <P><B>source</B> describes the origin of the error or warning.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error.</P>
+</TD>
+</TR>
+</Table>
+</UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/47f08084-7a74-4cf4-b525-e8b37f4eb5c1" ALT="cudtagrefflat"></P>
+</TD>
+<TD>
+<B>Image Reference In</B> <P>An Image reference is a handle to the actual image data in memory. It's important to note that you are responsible for manually releasing (deallocating) the memory associated with this image reference when it's no longer needed to prevent memory leaks.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/fda50ddd-c940-4322-8ba9-659770e706ff" ALT="c1dnclst"></P>
+</TD>
+<TD>
+<B>Color Palette</B> <P>The loaded color palette saved with the image.</P>
+</TD>
+</TR>
+</Table>
+<UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/39562623-e3d7-42c1-89d1-17f5608e8848" ALT="cnclst"></P>
+</TD>
+<TD>
+<B>ColorPaletteValue</B> </TD>
+</TR>
+</Table>
+<UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d50776e5-e0a6-4faa-9bca-be2bfd7ae9d5" ALT="cu8"></P>
+</TD>
+<TD>
+<B>Red</B> <P>Red pixel value</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d50776e5-e0a6-4faa-9bca-be2bfd7ae9d5" ALT="cu8"></P>
+</TD>
+<TD>
+<B>Green</B> <P>Green pixel value</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d50776e5-e0a6-4faa-9bca-be2bfd7ae9d5" ALT="cu8"></P>
+</TD>
+<TD>
+<B>Blue</B> <P>Blue pixel value</P>
+</TD>
+</TR>
+</Table>
+</UL>
+</UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/79211875-2bf8-4774-9601-e38cd492f53d" ALT="cbool"></P>
+</TD>
+<TD>
+<B>Compress</B> <P>Specifies whether to apply compression when saving</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/79211875-2bf8-4774-9601-e38cd492f53d" ALT="cbool"></P>
+</TD>
+<TD>
+<B>Base64 Encoded</B> <P>If TRUE, returns the entire image content as a Base64-encoded string.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/4770f323-1041-487b-8c09-fe6c4257f037" ALT="ierrcodeclst"></P>
+</TD>
+<TD>
+<B>error out</B> <P><B>error in</B> can accept error information wired from VIs previously called. Use this information to decide if any functionality should be bypassed in the event of errors from other VIs.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error. </P>
+</TD>
+</TR>
+</Table>
+<UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/672ab3d4-2c9c-4683-b218-3be7ca86b715" ALT="ibool"></P>
+</TD>
+<TD>
+<B>status</B> <P><B>status</B> is TRUE (X) if an error occurred or FALSE (checkmark) to indicate a warning or that no error occurred.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/6c13d811-2a5d-4876-a3dd-1191c075d983" ALT="ii32"></P>
+</TD>
+<TD>
+<B>code</B> </TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/9b1cfdad-3dc6-47ee-8539-08883f9799c2" ALT="istr"></P>
+</TD>
+<TD>
+<B>source</B> <P><B>source</B> describes the origin of the error or warning.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error.</P>
+</TD>
+</TR>
+</Table>
+</UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d6860962-ee65-44a0-a7cc-3bd9f767866b" ALT="iudtagrefflat"></P>
+</TD>
+<TD>
+<B>Image Reference Out</B> <P>An Image reference is a handle to the actual image data in memory. It's important to note that you are responsible for manually releasing (deallocating) the memory associated with this image reference when it's no longer needed to prevent memory leaks.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/9b1cfdad-3dc6-47ee-8539-08883f9799c2" ALT="istr"></P>
+</TD>
+<TD>
+<B>FileString</B> </TD>
+</TR>
+</Table>
+<HR>
+<A NAME="GetFileStringPng.vi"></A><H2>GetFileStringPng.vi</H2>
+<P>Returns the entire image content encoded as a string representing an image file, suitable for saving or transferring over the network.</P>
+<P><IMG SRC="https://github.com/user-attachments/assets/59b9fac9-7de1-4430-825a-237d71bd6a01" ALT="GetFileStringPng.vi"></P>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/93bd5727-fe92-40ad-800d-87a4d2a5f87e" ALT="cerrcodeclst"></P>
+</TD>
+<TD>
+<B>error in</B> <P><B>error in</B> can accept error information wired from VIs previously called. Use this information to decide if any functionality should be bypassed in the event of errors from other VIs.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error. </P>
+</TD>
+</TR>
+</Table>
+<UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/79211875-2bf8-4774-9601-e38cd492f53d" ALT="cbool"></P>
+</TD>
+<TD>
+<B>status</B> <P><B>status</B> is TRUE (X) if an error occurred or FALSE (checkmark) to indicate a warning or that no error occurred.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/362e56e4-8a44-41b1-8042-ceac2d93a68f" ALT="ci32"></P>
+</TD>
+<TD>
+<B>code</B> </TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/4e8d19c1-630b-4d53-99c8-ae2eebaca880" ALT="cstr"></P>
+</TD>
+<TD>
+<B>source</B> <P><B>source</B> describes the origin of the error or warning.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error.</P>
+</TD>
+</TR>
+</Table>
+</UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/47f08084-7a74-4cf4-b525-e8b37f4eb5c1" ALT="cudtagrefflat"></P>
+</TD>
+<TD>
+<B>Image Reference In</B> <P>An Image reference is a handle to the actual image data in memory. It's important to note that you are responsible for manually releasing (deallocating) the memory associated with this image reference when it's no longer needed to prevent memory leaks.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/fda50ddd-c940-4322-8ba9-659770e706ff" ALT="c1dnclst"></P>
+</TD>
+<TD>
+<B>Color Palette</B> <P>The loaded color palette saved with the image.</P>
+</TD>
+</TR>
+</Table>
+<UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/39562623-e3d7-42c1-89d1-17f5608e8848" ALT="cnclst"></P>
+</TD>
+<TD>
+<B>ColorPaletteValue</B> </TD>
+</TR>
+</Table>
+<UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d50776e5-e0a6-4faa-9bca-be2bfd7ae9d5" ALT="cu8"></P>
+</TD>
+<TD>
+<B>Red</B> <P>Red pixel value</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d50776e5-e0a6-4faa-9bca-be2bfd7ae9d5" ALT="cu8"></P>
+</TD>
+<TD>
+<B>Green</B> <P>Green pixel value</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d50776e5-e0a6-4faa-9bca-be2bfd7ae9d5" ALT="cu8"></P>
+</TD>
+<TD>
+<B>Blue</B> <P>Blue pixel value</P>
+</TD>
+</TR>
+</Table>
+</UL>
+</UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/79211875-2bf8-4774-9601-e38cd492f53d" ALT="cbool"></P>
+</TD>
+<TD>
+<B>Use bit depth</B> <P>Choose between bit depth-based or value-range-based conversion to unsigned format.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d8febe69-b63e-4cef-9fc0-a6fbf866a9df" ALT="cu32"></P>
+</TD>
+<TD>
+<B>Image Quality</B> <P>The degree of compression applied to the image.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/79211875-2bf8-4774-9601-e38cd492f53d" ALT="cbool"></P>
+</TD>
+<TD>
+<B>Base64 Encoded</B> <P>If TRUE, returns the entire image content as a Base64-encoded string.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/4770f323-1041-487b-8c09-fe6c4257f037" ALT="ierrcodeclst"></P>
+</TD>
+<TD>
+<B>error out</B> <P><B>error in</B> can accept error information wired from VIs previously called. Use this information to decide if any functionality should be bypassed in the event of errors from other VIs.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error. </P>
+</TD>
+</TR>
+</Table>
+<UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/672ab3d4-2c9c-4683-b218-3be7ca86b715" ALT="ibool"></P>
+</TD>
+<TD>
+<B>status</B> <P><B>status</B> is TRUE (X) if an error occurred or FALSE (checkmark) to indicate a warning or that no error occurred.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/6c13d811-2a5d-4876-a3dd-1191c075d983" ALT="ii32"></P>
+</TD>
+<TD>
+<B>code</B> </TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/9b1cfdad-3dc6-47ee-8539-08883f9799c2" ALT="istr"></P>
+</TD>
+<TD>
+<B>source</B> <P><B>source</B> describes the origin of the error or warning.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error.</P>
+</TD>
+</TR>
+</Table>
+</UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d6860962-ee65-44a0-a7cc-3bd9f767866b" ALT="iudtagrefflat"></P>
+</TD>
+<TD>
+<B>Image Reference Out</B> <P>An Image reference is a handle to the actual image data in memory. It's important to note that you are responsible for manually releasing (deallocating) the memory associated with this image reference when it's no longer needed to prevent memory leaks.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/9b1cfdad-3dc6-47ee-8539-08883f9799c2" ALT="istr"></P>
+</TD>
+<TD>
+<B>FileString</B> </TD>
+</TR>
+</Table>
+<HR>
+<A NAME="GetFileStringPngVisionInfo.vi"></A><H2>GetFileStringPngVisionInfo.vi</H2>
+<P>Returns the entire image content encoded as a string representing an image file, suitable for saving or transferring over the network.</P>
+<P><IMG SRC="https://github.com/user-attachments/assets/7a4149fd-704b-449a-bc9e-d6e4d17ef768" ALT="GetFileStringPngVisionInfo.vi"></P>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/93bd5727-fe92-40ad-800d-87a4d2a5f87e" ALT="cerrcodeclst"></P>
+</TD>
+<TD>
+<B>error in</B> <P><B>error in</B> can accept error information wired from VIs previously called. Use this information to decide if any functionality should be bypassed in the event of errors from other VIs.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error. </P>
+</TD>
+</TR>
+</Table>
+<UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/79211875-2bf8-4774-9601-e38cd492f53d" ALT="cbool"></P>
+</TD>
+<TD>
+<B>status</B> <P><B>status</B> is TRUE (X) if an error occurred or FALSE (checkmark) to indicate a warning or that no error occurred.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/362e56e4-8a44-41b1-8042-ceac2d93a68f" ALT="ci32"></P>
+</TD>
+<TD>
+<B>code</B> </TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/4e8d19c1-630b-4d53-99c8-ae2eebaca880" ALT="cstr"></P>
+</TD>
+<TD>
+<B>source</B> <P><B>source</B> describes the origin of the error or warning.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error.</P>
+</TD>
+</TR>
+</Table>
+</UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/47f08084-7a74-4cf4-b525-e8b37f4eb5c1" ALT="cudtagrefflat"></P>
+</TD>
+<TD>
+<B>Image Reference In</B> <P>An Image reference is a handle to the actual image data in memory. It's important to note that you are responsible for manually releasing (deallocating) the memory associated with this image reference when it's no longer needed to prevent memory leaks.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/fda50ddd-c940-4322-8ba9-659770e706ff" ALT="c1dnclst"></P>
+</TD>
+<TD>
+<B>Color Palette</B> <P>The loaded color palette saved with the image.</P>
+</TD>
+</TR>
+</Table>
+<UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/39562623-e3d7-42c1-89d1-17f5608e8848" ALT="cnclst"></P>
+</TD>
+<TD>
+<B>ColorPaletteValue</B> </TD>
+</TR>
+</Table>
+<UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d50776e5-e0a6-4faa-9bca-be2bfd7ae9d5" ALT="cu8"></P>
+</TD>
+<TD>
+<B>Red</B> <P>Red pixel value</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d50776e5-e0a6-4faa-9bca-be2bfd7ae9d5" ALT="cu8"></P>
+</TD>
+<TD>
+<B>Green</B> <P>Green pixel value</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d50776e5-e0a6-4faa-9bca-be2bfd7ae9d5" ALT="cu8"></P>
+</TD>
+<TD>
+<B>Blue</B> <P>Blue pixel value</P>
+</TD>
+</TR>
+</Table>
+</UL>
+</UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/79211875-2bf8-4774-9601-e38cd492f53d" ALT="cbool"></P>
+</TD>
+<TD>
+<B>Base64 Encoded</B> <P>If TRUE, returns the entire image content as a Base64-encoded string.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/4770f323-1041-487b-8c09-fe6c4257f037" ALT="ierrcodeclst"></P>
+</TD>
+<TD>
+<B>error out</B> <P><B>error in</B> can accept error information wired from VIs previously called. Use this information to decide if any functionality should be bypassed in the event of errors from other VIs.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error. </P>
+</TD>
+</TR>
+</Table>
+<UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/672ab3d4-2c9c-4683-b218-3be7ca86b715" ALT="ibool"></P>
+</TD>
+<TD>
+<B>status</B> <P><B>status</B> is TRUE (X) if an error occurred or FALSE (checkmark) to indicate a warning or that no error occurred.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/6c13d811-2a5d-4876-a3dd-1191c075d983" ALT="ii32"></P>
+</TD>
+<TD>
+<B>code</B> </TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/9b1cfdad-3dc6-47ee-8539-08883f9799c2" ALT="istr"></P>
+</TD>
+<TD>
+<B>source</B> <P><B>source</B> describes the origin of the error or warning.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error.</P>
+</TD>
+</TR>
+</Table>
+</UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d6860962-ee65-44a0-a7cc-3bd9f767866b" ALT="iudtagrefflat"></P>
+</TD>
+<TD>
+<B>Image Reference Out</B> <P>An Image reference is a handle to the actual image data in memory. It's important to note that you are responsible for manually releasing (deallocating) the memory associated with this image reference when it's no longer needed to prevent memory leaks.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/9b1cfdad-3dc6-47ee-8539-08883f9799c2" ALT="istr"></P>
+</TD>
+<TD>
+<B>FileString</B> </TD>
+</TR>
+</Table>
+<HR>
+<A NAME="GetFileStringJpeg.vi"></A><H2>GetFileStringJpeg.vi</H2>
+<P>Returns the entire image content encoded as a string representing an image file, suitable for saving or transferring over the network.</P>
+<P><IMG SRC="https://github.com/user-attachments/assets/c44e5a1e-62c8-4bc7-9769-d7cef3df15f3" ALT="GetFileStringJpeg.vi"></P>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/93bd5727-fe92-40ad-800d-87a4d2a5f87e" ALT="cerrcodeclst"></P>
+</TD>
+<TD>
+<B>error in</B> <P><B>error in</B> can accept error information wired from VIs previously called. Use this information to decide if any functionality should be bypassed in the event of errors from other VIs.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error. </P>
+</TD>
+</TR>
+</Table>
+<UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/79211875-2bf8-4774-9601-e38cd492f53d" ALT="cbool"></P>
+</TD>
+<TD>
+<B>status</B> <P><B>status</B> is TRUE (X) if an error occurred or FALSE (checkmark) to indicate a warning or that no error occurred.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/362e56e4-8a44-41b1-8042-ceac2d93a68f" ALT="ci32"></P>
+</TD>
+<TD>
+<B>code</B> </TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/4e8d19c1-630b-4d53-99c8-ae2eebaca880" ALT="cstr"></P>
+</TD>
+<TD>
+<B>source</B> <P><B>source</B> describes the origin of the error or warning.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error.</P>
+</TD>
+</TR>
+</Table>
+</UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/47f08084-7a74-4cf4-b525-e8b37f4eb5c1" ALT="cudtagrefflat"></P>
+</TD>
+<TD>
+<B>Image Reference In</B> <P>An Image reference is a handle to the actual image data in memory. It's important to note that you are responsible for manually releasing (deallocating) the memory associated with this image reference when it's no longer needed to prevent memory leaks.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/fda50ddd-c940-4322-8ba9-659770e706ff" ALT="c1dnclst"></P>
+</TD>
+<TD>
+<B>Color Palette</B> <P>The loaded color palette saved with the image.</P>
+</TD>
+</TR>
+</Table>
+<UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/39562623-e3d7-42c1-89d1-17f5608e8848" ALT="cnclst"></P>
+</TD>
+<TD>
+<B>ColorPaletteValue</B> </TD>
+</TR>
+</Table>
+<UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d50776e5-e0a6-4faa-9bca-be2bfd7ae9d5" ALT="cu8"></P>
+</TD>
+<TD>
+<B>Red</B> <P>Red pixel value</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d50776e5-e0a6-4faa-9bca-be2bfd7ae9d5" ALT="cu8"></P>
+</TD>
+<TD>
+<B>Green</B> <P>Green pixel value</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d50776e5-e0a6-4faa-9bca-be2bfd7ae9d5" ALT="cu8"></P>
+</TD>
+<TD>
+<B>Blue</B> <P>Blue pixel value</P>
+</TD>
+</TR>
+</Table>
+</UL>
+</UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d8febe69-b63e-4cef-9fc0-a6fbf866a9df" ALT="cu32"></P>
+</TD>
+<TD>
+<B>Image Quality</B> <P>The degree of compression applied to the image.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/79211875-2bf8-4774-9601-e38cd492f53d" ALT="cbool"></P>
+</TD>
+<TD>
+<B>Base64 Encoded</B> <P>If TRUE, returns the entire image content as a Base64-encoded string.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/4770f323-1041-487b-8c09-fe6c4257f037" ALT="ierrcodeclst"></P>
+</TD>
+<TD>
+<B>error out</B> <P><B>error in</B> can accept error information wired from VIs previously called. Use this information to decide if any functionality should be bypassed in the event of errors from other VIs.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error. </P>
+</TD>
+</TR>
+</Table>
+<UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/672ab3d4-2c9c-4683-b218-3be7ca86b715" ALT="ibool"></P>
+</TD>
+<TD>
+<B>status</B> <P><B>status</B> is TRUE (X) if an error occurred or FALSE (checkmark) to indicate a warning or that no error occurred.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/6c13d811-2a5d-4876-a3dd-1191c075d983" ALT="ii32"></P>
+</TD>
+<TD>
+<B>code</B> </TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/9b1cfdad-3dc6-47ee-8539-08883f9799c2" ALT="istr"></P>
+</TD>
+<TD>
+<B>source</B> <P><B>source</B> describes the origin of the error or warning.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error.</P>
+</TD>
+</TR>
+</Table>
+</UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d6860962-ee65-44a0-a7cc-3bd9f767866b" ALT="iudtagrefflat"></P>
+</TD>
+<TD>
+<B>Image Reference Out</B> <P>An Image reference is a handle to the actual image data in memory. It's important to note that you are responsible for manually releasing (deallocating) the memory associated with this image reference when it's no longer needed to prevent memory leaks.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/9b1cfdad-3dc6-47ee-8539-08883f9799c2" ALT="istr"></P>
+</TD>
+<TD>
+<B>FileString</B> </TD>
+</TR>
+</Table>
+<HR>
+<A NAME="GetFileStringTiff.vi"></A><H2>GetFileStringTiff.vi</H2>
+<P>Returns the entire image content encoded as a string representing an image file, suitable for saving or transferring over the network.</P>
+<P><IMG SRC="https://github.com/user-attachments/assets/8a08497b-a65a-4d29-8f99-8cf7ade949b1" ALT="GetFileStringTiff.vi"></P>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/93bd5727-fe92-40ad-800d-87a4d2a5f87e" ALT="cerrcodeclst"></P>
+</TD>
+<TD>
+<B>error in</B> <P><B>error in</B> can accept error information wired from VIs previously called. Use this information to decide if any functionality should be bypassed in the event of errors from other VIs.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error. </P>
+</TD>
+</TR>
+</Table>
+<UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/79211875-2bf8-4774-9601-e38cd492f53d" ALT="cbool"></P>
+</TD>
+<TD>
+<B>status</B> <P><B>status</B> is TRUE (X) if an error occurred or FALSE (checkmark) to indicate a warning or that no error occurred.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/362e56e4-8a44-41b1-8042-ceac2d93a68f" ALT="ci32"></P>
+</TD>
+<TD>
+<B>code</B> </TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/4e8d19c1-630b-4d53-99c8-ae2eebaca880" ALT="cstr"></P>
+</TD>
+<TD>
+<B>source</B> <P><B>source</B> describes the origin of the error or warning.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error.</P>
+</TD>
+</TR>
+</Table>
+</UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/47f08084-7a74-4cf4-b525-e8b37f4eb5c1" ALT="cudtagrefflat"></P>
+</TD>
+<TD>
+<B>Image Reference In</B> <P>An Image reference is a handle to the actual image data in memory. It's important to note that you are responsible for manually releasing (deallocating) the memory associated with this image reference when it's no longer needed to prevent memory leaks.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/fda50ddd-c940-4322-8ba9-659770e706ff" ALT="c1dnclst"></P>
+</TD>
+<TD>
+<B>Color Palette</B> <P>The loaded color palette saved with the image.</P>
+</TD>
+</TR>
+</Table>
+<UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/39562623-e3d7-42c1-89d1-17f5608e8848" ALT="cnclst"></P>
+</TD>
+<TD>
+<B>ColorPaletteValue</B> </TD>
+</TR>
+</Table>
+<UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d50776e5-e0a6-4faa-9bca-be2bfd7ae9d5" ALT="cu8"></P>
+</TD>
+<TD>
+<B>Red</B> <P>Red pixel value</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d50776e5-e0a6-4faa-9bca-be2bfd7ae9d5" ALT="cu8"></P>
+</TD>
+<TD>
+<B>Green</B> <P>Green pixel value</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d50776e5-e0a6-4faa-9bca-be2bfd7ae9d5" ALT="cu8"></P>
+</TD>
+<TD>
+<B>Blue</B> <P>Blue pixel value</P>
+</TD>
+</TR>
+</Table>
+</UL>
+</UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/39562623-e3d7-42c1-89d1-17f5608e8848" ALT="cnclst"></P>
+</TD>
+<TD>
+<B>TIFF Options</B> </TD>
+</TR>
+</Table>
+<UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/4d8d2e6e-e565-4c9b-88f8-694f8ce6d2b5" ALT="cdbl"></P>
+</TD>
+<TD>
+<B>Rows Per Strip</B> </TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/362e56e4-8a44-41b1-8042-ceac2d93a68f" ALT="ci32"></P>
+</TD>
+<TD>
+<B>Photometric</B> <P><B>Photometric</B> designates whether to interpret white or black as a zero value.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/362e56e4-8a44-41b1-8042-ceac2d93a68f" ALT="ci32"></P>
+</TD>
+<TD>
+<B>Compression Type</B> <P><B>Compression Type</B> determines the compression type. By default, no compression is used.</P>
+</TD>
+</TR>
+</Table>
+</UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/79211875-2bf8-4774-9601-e38cd492f53d" ALT="cbool"></P>
+</TD>
+<TD>
+<B>Base64 Encoded</B> <P>If TRUE, returns the entire image content as a Base64-encoded string.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/4770f323-1041-487b-8c09-fe6c4257f037" ALT="ierrcodeclst"></P>
+</TD>
+<TD>
+<B>error out</B> <P><B>error in</B> can accept error information wired from VIs previously called. Use this information to decide if any functionality should be bypassed in the event of errors from other VIs.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error. </P>
+</TD>
+</TR>
+</Table>
+<UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/672ab3d4-2c9c-4683-b218-3be7ca86b715" ALT="ibool"></P>
+</TD>
+<TD>
+<B>status</B> <P><B>status</B> is TRUE (X) if an error occurred or FALSE (checkmark) to indicate a warning or that no error occurred.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/6c13d811-2a5d-4876-a3dd-1191c075d983" ALT="ii32"></P>
+</TD>
+<TD>
+<B>code</B> </TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/9b1cfdad-3dc6-47ee-8539-08883f9799c2" ALT="istr"></P>
+</TD>
+<TD>
+<B>source</B> <P><B>source</B> describes the origin of the error or warning.</P>
+<P></P>
+<P>Right-click the <B>error in</B> control on the front panel and select <B>Explain Error</B> or <B>Explain Warning</B> from the shortcut menu for more information about the error.</P>
+</TD>
+</TR>
+</Table>
+</UL>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/d6860962-ee65-44a0-a7cc-3bd9f767866b" ALT="iudtagrefflat"></P>
+</TD>
+<TD>
+<B>Image Reference Out</B> <P>An Image reference is a handle to the actual image data in memory. It's important to note that you are responsible for manually releasing (deallocating) the memory associated with this image reference when it's no longer needed to prevent memory leaks.</P>
+</TD>
+</TR>
+</Table>
+<Table>
+<TR valign=TOP>
+<TD>
+<P><IMG SRC="https://github.com/user-attachments/assets/9b1cfdad-3dc6-47ee-8539-08883f9799c2" ALT="istr"></P>
+</TD>
+<TD>
+<B>FileString</B> </TD>
+</TR>
+</Table>
 </BODY>
 </HTML>
