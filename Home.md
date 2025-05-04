@@ -20,7 +20,11 @@ Functions:
   * [ReadCustomData](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/Management#readcustomdatavi)
   * [ReadAllCustomKeys](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/Management#readallcustomkeysvi)
   * [RemoveCustomData](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/Management#removecustomdatavi)
-
+* [File](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/File)
+  * [ReadFile](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/File#readimagefilevi)
+  * [ReadImgeFileInfo](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/File#readimagefileinfovi)
+  * [ReadImageFileWithVisionInfo](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/File#readimagefilewithvisioninfovi)
+  * [GetFileString](https://github.com/Kamleitner-Lukas/OpenLvVision_Image/wiki/File#getfilestringvi)
 
 System Requirements:
    *  LabView 2024 or newer (including the Community Edition)
